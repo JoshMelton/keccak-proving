@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi polymorphism clone is trivial: every Boolean operation commuting with chi is a constant or a projection",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1733-259d2bcb8119-e7b22c2f6514.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49594780324",
-      "updatedAt": "2026-12-15T20:31:29.223Z",
+      "updatedAt": "2026-12-15T20:31:34.489Z",
       "commentId": 7737132190,
       "githubAuthorId": 280414461,
       "prCreatedAt": "2026-12-15T02:19:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T20:31:34.489Z"
     },
     {
       "id": "pr-1726-c8095909bba9-401779de3011",
