@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Shared DNF and CNF of the inverse Keccak chi row both cost exactly 25 per row: 8,000 for the full layer (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1724-a3052f9c8183-f7a48028ce16.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49594780324",
-      "updatedAt": "2026-12-15T20:26:49.369Z",
+      "updatedAt": "2026-12-15T20:26:54.846Z",
       "commentId": 7719854639,
       "githubAuthorId": 146310641,
       "prCreatedAt": "2026-12-15T01:22:49Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T20:26:54.846Z"
     },
     {
       "id": "pr-1714-57462ab7adaa-312d3c33e033",
