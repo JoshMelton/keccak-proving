@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi NAND frontier: formula size exactly eight, depth exactly five per output bit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1684-b40ee16c3071-78fabe4cc756.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49594780324",
-      "updatedAt": "2026-12-15T19:59:41.461Z",
+      "updatedAt": "2026-12-15T19:59:46.518Z",
       "commentId": 7724579983,
       "githubAuthorId": 280337924,
       "prCreatedAt": "2026-12-14T23:59:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T19:59:46.518Z"
     },
     {
       "id": "pr-1682-c35c9bb2f228-a7ac70cc9385",
