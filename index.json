@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact degree-drop locus of the eq-weighted Keccak chi line-fold",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1763-57c72770c08f-2e305ff7892f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49596587361",
-      "updatedAt": "2026-12-15T21:17:28.896Z",
+      "updatedAt": "2026-12-15T21:17:38.318Z",
       "commentId": 7722716475,
       "githubAuthorId": 201839785,
       "prCreatedAt": "2026-12-15T03:49:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T21:17:38.318Z"
     },
     {
       "id": "pr-1762-0e62b2b2f790-50345b9168b9",
