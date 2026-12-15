@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact eleven-bit dependency of the Keccak linear layer lambda: flipping a support bit flips the output, others never do",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1673-4751302a27fd-7a1929f15748.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49593958849",
-      "updatedAt": "2026-12-15T19:14:56.962Z",
+      "updatedAt": "2026-12-15T19:15:01.677Z",
       "commentId": 7719169986,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-14T23:27:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T19:15:01.677Z"
     },
     {
       "id": "pr-1638-86f9fefcc463-ef2469fb16f9",
