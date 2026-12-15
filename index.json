@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact adaptive quadratic-query frontier for Keccak chi: 5n queries necessary and sufficient, optimal first query affine",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1750-58e8ef9c7b32-244c22fe1a00.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49596587361",
-      "updatedAt": "2026-12-15T21:39:14.114Z",
+      "updatedAt": "2026-12-15T21:39:19.674Z",
       "commentId": 7724213967,
       "githubAuthorId": 280396766,
       "prCreatedAt": "2026-12-15T03:09:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T21:39:19.674Z"
     },
     {
       "id": "pr-1770-1e8850fb30a2-5db16d28a8c6",
