@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Simultaneous minimum Keccak stack capacity at every depth cut for heterogeneous replay limits",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1643-e1e370911dc6-0dc46269fea7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49594780324",
-      "updatedAt": "2026-12-15T20:09:00.485Z",
+      "updatedAt": "2026-12-15T20:09:05.254Z",
       "commentId": 7716042540,
       "githubAuthorId": 113006234,
       "prCreatedAt": "2026-12-14T22:17:29Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T20:09:05.254Z"
     },
     {
       "id": "pr-1709-65b1172359e7-9ab76d6b6f77",
