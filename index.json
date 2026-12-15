@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Pinned EthLib Keccak state separate-helper AND frontier: exact width 1600-min(s1,s2), one-sided help saves nothing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1764-6539dd93e6f4-5ec7e3969105.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49672973771",
-      "updatedAt": "2026-12-15T23:31:23.240Z",
+      "updatedAt": "2026-12-15T23:31:28.093Z",
       "commentId": 7722774195,
       "githubAuthorId": 282216003,
       "prCreatedAt": "2026-12-15T03:50:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T23:31:28.093Z"
     },
     {
       "id": "pr-1705-a07020bb0598-113fb48728fb",
