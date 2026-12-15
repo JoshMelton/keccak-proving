@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Optimal pruning of the Keccak witness input transpose on a partially filled 64-row tile",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1640-20069b38ef7d-5cb474950078.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49593958849",
-      "updatedAt": "2026-12-15T19:31:32.225Z",
+      "updatedAt": "2026-12-15T19:31:37.603Z",
       "commentId": 7716174992,
       "githubAuthorId": 113006234,
       "prCreatedAt": "2026-12-14T22:13:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T19:31:37.603Z"
     },
     {
       "id": "pr-1678-6f91c852dfbc-083c35121f4d",
