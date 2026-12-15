@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact TFHE programmable-bootstrap noise frontier of Keccak chi: coefficient weight 6, 66v fresh-output threshold, 22v binary-gate dichotomy (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1767-eba841705cd3-14746ad293c4.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49596587361",
-      "updatedAt": "2026-12-15T21:41:16.520Z",
+      "updatedAt": "2026-12-15T21:41:20.976Z",
       "commentId": 7722830161,
       "githubAuthorId": 282220552,
       "prCreatedAt": "2026-12-15T03:54:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T21:41:20.976Z"
     },
     {
       "id": "pr-1705-a07020bb0598-113fb48728fb",
