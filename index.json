@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A width penalty for excess encoder span in binary polynomial RMFE for Keccak chi",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1956-aae5b46f3aaf-06142c317706.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49805549901",
-      "updatedAt": "2026-12-16T13:22:44.445Z",
+      "updatedAt": "2026-12-16T13:22:52.112Z",
       "commentId": 7735726681,
       "githubAuthorId": 135990462,
       "prCreatedAt": "2026-12-15T11:50:12Z",
