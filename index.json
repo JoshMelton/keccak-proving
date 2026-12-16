@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-1956-aae5b46f3aaf-06142c317706",
+      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
+      "chainId": 61999,
+      "repository": "MuncleUscles/keccak-proving",
+      "pr": 1956,
+      "head": "aae5b46f3aaf11d02414fa28a5f1758c8d19fd6e",
+      "wallet": "0xdf951C890dC37866a752306B5164924cae3334B7",
+      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
+      "protocolCommit": "01535ba8b7147140658553e1fc909c557ee06afb",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "A width penalty for excess encoder span in binary polynomial RMFE for Keccak chi",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "655",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "655",
+        "problem": "keccak-proving",
+        "returned_points": "95",
+        "total_award_budgets": "188250",
+        "total_awarded": "187195",
+        "total_impact_points": "5585",
+        "total_initial_points": "181610",
+        "total_note_points": "10575",
+        "total_reserved_points": "1055",
+        "total_returned_points": "30695",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1956-aae5b46f3aaf-06142c317706",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-37-0b738e5c0371-1a95213f1c9f",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated. The credited record establishes the arbitrary-decoder bound 3k ≤ 2d+3 for linear encoders. The downstream proof applies that result directly when readback nullity is zero and, more importantly, reuses its two-shift framework, consistency classification and intersection machinery to control the positive-nullity branch. Tracking the three intersection losses by the common-kernel dimension produces the new excess-span penalty. These uses form one mathematical dependency, not separate awards. Although the zero-nullity invocation coul",
+            "reason_hash": "0ce77e334c0b80ca8c86429fe75e8a8f4241c88d7bf105c1d40ca768c8b2d4ee"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The evidence supports a meaningful extension of the earlier argument, not merely citation, import use or generic infrastructure. It does not demonstrate the unusually strong impact required for band3. No circular attribution, artificial splitting or duplicate allocation is evident. The remaining 15 points return to the downstream contributor; the upfront payout remains unchanged, with no new points or recursive propagation."
+      },
+      "dependencies": [
+        "pr-37-0b738e5c0371-1a95213f1c9f"
+      ],
+      "report": "reports/pr-1956-aae5b46f3aaf-06142c317706.json",
+      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49868788084",
+      "updatedAt": "2026-12-16T18:18:04.780Z",
+      "commentId": 7735726681,
+      "githubAuthorId": 135990462,
+      "prCreatedAt": "2026-12-15T11:50:12Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T13:29:33.062Z"
+    },
+    {
       "id": "pr-2018-13ea566e1809-4ad3a3753926",
       "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
       "chainId": 61999,
@@ -99,73 +166,6 @@
       "failureKind": "proof-invalid",
       "needsResume": false,
       "decidedAt": "2026-12-16T16:40:06.532Z"
-    },
-    {
-      "id": "pr-1956-aae5b46f3aaf-06142c317706",
-      "contract": "0x5c9f2B131E83bA4C9E55574289dD4bDCDDc61140",
-      "chainId": 61999,
-      "repository": "MuncleUscles/keccak-proving",
-      "pr": 1956,
-      "head": "aae5b46f3aaf11d02414fa28a5f1758c8d19fd6e",
-      "wallet": "0xdf951C890dC37866a752306B5164924cae3334B7",
-      "policy": "cd01845e6b488e69eead4c5a70610d00a97b0235ec6b57873ded7290c9ee285c",
-      "protocolCommit": "01535ba8b7147140658553e1fc909c557ee06afb",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "A width penalty for excess encoder span in binary polynomial RMFE for Keccak chi",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "655",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "655",
-        "problem": "keccak-proving",
-        "returned_points": "95",
-        "total_award_budgets": "188250",
-        "total_awarded": "187195",
-        "total_impact_points": "5585",
-        "total_initial_points": "181610",
-        "total_note_points": "10575",
-        "total_reserved_points": "1055",
-        "total_returned_points": "30695",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1956-aae5b46f3aaf-06142c317706",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-37-0b738e5c0371-1a95213f1c9f",
-            "points": "30",
-            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated. The credited record establishes the arbitrary-decoder bound 3k ≤ 2d+3 for linear encoders. The downstream proof applies that result directly when readback nullity is zero and, more importantly, reuses its two-shift framework, consistency classification and intersection machinery to control the positive-nullity branch. Tracking the three intersection losses by the common-kernel dimension produces the new excess-span penalty. These uses form one mathematical dependency, not separate awards. Although the zero-nullity invocation coul",
-            "reason_hash": "0ce77e334c0b80ca8c86429fe75e8a8f4241c88d7bf105c1d40ca768c8b2d4ee"
-          }
-        ],
-        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The evidence supports a meaningful extension of the earlier argument, not merely citation, import use or generic infrastructure. It does not demonstrate the unusually strong impact required for band3. No circular attribution, artificial splitting or duplicate allocation is evident. The remaining 15 points return to the downstream contributor; the upfront payout remains unchanged, with no new points or recursive propagation."
-      },
-      "dependencies": [
-        "pr-37-0b738e5c0371-1a95213f1c9f"
-      ],
-      "report": "reports/pr-1956-aae5b46f3aaf-06142c317706.json",
-      "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49805549901",
-      "updatedAt": "2026-12-16T13:31:41.475Z",
-      "commentId": 7735726681,
-      "githubAuthorId": 135990462,
-      "prCreatedAt": "2026-12-15T11:50:12Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-16T13:29:33.062Z"
     },
     {
       "id": "pr-1981-c620210ff246-ef69d66fa9a8",
