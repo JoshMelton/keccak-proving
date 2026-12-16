@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact matroid-antichain packing capacity for Keccak AND channels, anchored at pinned EthLib LANES: 25 lanes pack iff k <= 5200300 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2000-a2432e278f5f-889595b5489b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49751549090",
-      "updatedAt": "2026-12-16T08:25:38.007Z",
+      "updatedAt": "2026-12-16T08:25:43.655Z",
       "commentId": 7741842224,
       "githubAuthorId": 280254488,
       "prCreatedAt": "2026-12-15T16:22:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T08:25:43.655Z"
     },
     {
       "id": "pr-1129-8ea332c40e3c-71bbeff56b6b",
