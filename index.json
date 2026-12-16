@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact span-program frontier of a Keccak chi component: six rows and dimension three are necessary and sufficient, 30n rows per layer (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1842-353f3f84a78a-bfc8a0134e67.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49723014531",
-      "updatedAt": "2026-12-16T05:29:40.033Z",
+      "updatedAt": "2026-12-16T05:29:44.806Z",
       "commentId": 7725135222,
       "githubAuthorId": 282217503,
       "prCreatedAt": "2026-12-15T05:52:43Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T05:29:44.806Z"
     },
     {
       "id": "pr-1705-a07020bb0598-113fb48728fb",
