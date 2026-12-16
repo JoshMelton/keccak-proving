@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact differential-privacy frontier for a Keccak chi bit readout: accuracy at most r/(1+r), extremal mechanism unique",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1994-35010ce5e01f-af18cd94e799.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49791706886",
-      "updatedAt": "2026-12-16T12:10:57.731Z",
+      "updatedAt": "2026-12-16T12:11:02.126Z",
       "commentId": 7739887850,
       "githubAuthorId": 282601487,
       "prCreatedAt": "2026-12-15T15:20:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T12:11:02.126Z"
     },
     {
       "id": "pr-1705-a07020bb0598-113fb48728fb",
