@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1956-aae5b46f3aaf-06142c317706",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-37-0b738e5c0371-1a95213f1c9f",
+            "points": "30",
+            "reason_excerpt": "Substantive reuse beyond routine infrastructure is demonstrated. The credited record establishes the arbitrary-decoder bound 3k ≤ 2d+3 for linear encoders. The downstream proof applies that result directly when readback nullity is zero and, more importantly, reuses its two-shift framework, consistency classification and intersection machinery to control the positive-nullity branch. Tracking the three intersection losses by the common-kernel dimension produces the new excess-span penalty. These uses form one mathematical dependency, not separate awards. Although the zero-nullity invocation coul",
+            "reason_hash": "0ce77e334c0b80ca8c86429fe75e8a8f4241c88d7bf105c1d40ca768c8b2d4ee"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The evidence supports a meaningful extension of the earlier argument, not merely citation, import use or generic infrastructure. It does not demonstrate the unusually strong impact required for band3. No circular attribution, artificial splitting or duplicate allocation is evident. The remaining 15 points return to the downstream contributor; the upfront payout remains unchanged, with no new points or recursive propagation."
+      },
       "dependencies": [
         "pr-37-0b738e5c0371-1a95213f1c9f"
       ],
       "report": "reports/pr-1956-aae5b46f3aaf-06142c317706.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/49805549901",
-      "updatedAt": "2026-12-16T13:31:30.048Z",
+      "updatedAt": "2026-12-16T13:31:34.888Z",
       "commentId": 7735726681,
       "githubAuthorId": 135990462,
       "prCreatedAt": "2026-12-15T11:50:12Z",
