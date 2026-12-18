@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Equal-weight testing by one binary polynomial product: width at least log2(k+2), exactly 5 at LANES=25 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2293-6037448ad800-5c9d63941a90.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50378764918",
-      "updatedAt": "2026-12-18T23:28:27.225Z",
+      "updatedAt": "2026-12-18T23:28:32.114Z",
       "commentId": 7850967565,
       "githubAuthorId": 280564327,
       "prCreatedAt": "2026-12-18T19:10:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T23:28:32.114Z"
     },
     {
       "id": "pr-2039-86518dc656b4-cbff8f025d12",
