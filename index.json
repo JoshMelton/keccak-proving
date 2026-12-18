@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib Keccak state AND-weight threshold comparison dimension is exactly C(1600,t+1) (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1995-e6f00e39475a-751c6f1f7e0e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50321937414",
-      "updatedAt": "2026-12-18T16:29:11.170Z",
+      "updatedAt": "2026-12-18T16:29:15.890Z",
       "commentId": 7740772220,
       "githubAuthorId": 282222864,
       "prCreatedAt": "2026-12-15T15:41:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T16:29:15.890Z"
     },
     {
       "id": "pr-2004-eed8817015cf-4ef08e76a648",
