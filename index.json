@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact adaptive query frontier for a masked Keccak round: three chosen inputs recover both 1600-bit masks, two cannot",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2016-27cc369fbf7f-9c800b366fc7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50321937414",
-      "updatedAt": "2026-12-18T16:55:57.513Z",
+      "updatedAt": "2026-12-18T16:56:02.025Z",
       "commentId": 7745176111,
       "githubAuthorId": 280239093,
       "prCreatedAt": "2026-12-15T18:15:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T16:56:02.025Z"
     },
     {
       "id": "pr-2011-9e76d7160b51-90841036c9a1",
