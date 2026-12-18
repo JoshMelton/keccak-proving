@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact circulant complete-mapping classification of the EthLib Keccak chi row: masks {0, 5, 24, 29}",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1861-080045d97931-61dfb2274dd8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50303624763",
-      "updatedAt": "2026-12-18T13:38:30.020Z",
+      "updatedAt": "2026-12-18T13:38:34.528Z",
       "commentId": 7725974443,
       "githubAuthorId": 282599085,
       "prCreatedAt": "2026-12-15T06:19:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T13:38:34.528Z"
     },
     {
       "id": "pr-1862-c1102990a8c6-58d469d14e9e",
