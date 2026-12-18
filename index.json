@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact joint AND frontier of EthLib Keccak chi and its transpose: 3200 helpers, no sharing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1991-9b8e3ac82f79-4818efcf5da3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50321937414",
-      "updatedAt": "2026-12-18T16:16:13.377Z",
+      "updatedAt": "2026-12-18T16:16:18.214Z",
       "commentId": 7739647983,
       "githubAuthorId": 280344643,
       "prCreatedAt": "2026-12-15T15:05:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T16:16:18.214Z"
     },
     {
       "id": "pr-1957-8355ae7dd409-b040f840c930",
