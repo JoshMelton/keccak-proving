@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Upper-triangular 2x2 F2 matrix RMFE capacity is exactly two channels (EthLib-anchored formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2019-8bcd8066ce31-659937909c0e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T17:10:44.905Z",
+      "updatedAt": "2026-12-18T17:10:50.767Z",
       "commentId": 7745428146,
       "githubAuthorId": 280343310,
       "prCreatedAt": "2026-12-15T18:22:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T17:10:50.767Z"
     },
     {
       "id": "pr-2011-9e76d7160b51-90841036c9a1",
