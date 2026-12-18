@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact multiplexer-gate formula frontier of EthLib Keccak chi: two mux gates and depth two per output bit, 3,200 per layer (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2066-c5bd09d06ce1-b25592dd396a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T19:49:28.288Z",
+      "updatedAt": "2026-12-18T19:49:34.450Z",
       "commentId": 7751786205,
       "githubAuthorId": 282220552,
       "prCreatedAt": "2026-12-15T22:20:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T19:49:34.450Z"
     },
     {
       "id": "pr-2051-b71bac85932c-b0f96ed6afd0",
