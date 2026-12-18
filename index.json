@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact AND frontier of quadratic Keccak chi readouts: one extra AND iff all principal Pfaffians vanish",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2056-c5b8928de010-b8d8837c2a60.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T18:45:19.415Z",
+      "updatedAt": "2026-12-18T18:45:24.404Z",
       "commentId": 7833452748,
       "githubAuthorId": 283516992,
       "prCreatedAt": "2026-12-15T21:51:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T18:45:24.404Z"
     },
     {
       "id": "pr-2060-3a48700bd7a2-85a02986847c",
