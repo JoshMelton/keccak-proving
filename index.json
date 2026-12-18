@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact McCormick integrality-gap frontier of one EthLib chi row: at most two active AND terms Boolean, five halves relaxed, unique half-point maximizer",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2065-1bbf0fe3737f-1cfb74c08210.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T19:00:54.242Z",
+      "updatedAt": "2026-12-18T19:00:59.892Z",
       "commentId": 7751782368,
       "githubAuthorId": 283380729,
       "prCreatedAt": "2026-12-15T22:20:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T19:00:59.892Z"
     },
     {
       "id": "pr-2064-931626b11035-f2ba8ba0ab26",
