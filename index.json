@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Binary polynomial RMFE total encoder-decoder sparsity is exactly 2k: extremals are AP-free monomial packings",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2032-93cf008e4773-85c7dd3fe0f3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T17:56:47.030Z",
+      "updatedAt": "2026-12-18T17:56:52.134Z",
       "commentId": 7748492422,
       "githubAuthorId": 280337100,
       "prCreatedAt": "2026-12-15T20:16:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T17:56:52.134Z"
     },
     {
       "id": "pr-2031-6a0abffbd743-32e4f3bf5350",
