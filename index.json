@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Strided Keccak RMFE packing costs exactly the stride: width d at stride s iff unrestricted width ceil(d/s)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2029-631ddbe305c3-84bfb5281f3a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T18:10:03.682Z",
+      "updatedAt": "2026-12-18T18:10:09.290Z",
       "commentId": 7848768061,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-15T19:57:07Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T18:10:09.290Z"
     },
     {
       "id": "pr-2043-6f1896e8055c-fe92a3637d63",
