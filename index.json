@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Additive secret sharing of EthLib Keccak chi: share-local computation iff affine, no chi output bit is share-local",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1813-dd7e03b5a56d-233363368577.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50282610448",
-      "updatedAt": "2026-12-18T12:17:17.140Z",
+      "updatedAt": "2026-12-18T12:17:21.796Z",
       "commentId": 7724718661,
       "githubAuthorId": 280330226,
       "prCreatedAt": "2026-12-15T05:26:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T12:17:21.796Z"
     },
     {
       "id": "pr-1827-3e6ed469501b-39dbd5a1186d",
