@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact communication-matrix rank of Keccak chi parity across the even/odd cut: 2^(2n), 2^640 full layer (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1856-82bdd4fcd8ac-b3eb1260bdd1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50297704843",
-      "updatedAt": "2026-12-18T13:11:07.118Z",
+      "updatedAt": "2026-12-18T13:11:11.858Z",
       "commentId": 7725837689,
       "githubAuthorId": 283084622,
       "prCreatedAt": "2026-12-15T06:15:26Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T13:11:11.858Z"
     },
     {
       "id": "pr-1957-8355ae7dd409-b040f840c930",
