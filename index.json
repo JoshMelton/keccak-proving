@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Random linear fingerprinting of EthLib Keccak chi: exact 1/p soundness, t-fingerprint p^-t, deterministic frontier (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2051-b71bac85932c-b0f96ed6afd0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T19:47:38.774Z",
+      "updatedAt": "2026-12-18T19:47:44.969Z",
       "commentId": 7850180736,
       "githubAuthorId": 153964677,
       "prCreatedAt": "2026-12-15T21:44:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T19:47:44.969Z"
     },
     {
       "id": "pr-2039-86518dc656b4-cbff8f025d12",
