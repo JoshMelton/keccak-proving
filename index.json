@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak theta 64th and 128th iterate fixed sector is exactly the column-parity-constant states (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2020-f8fe1fa1c4a3-72debbc247d7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50328288983",
-      "updatedAt": "2026-12-18T17:30:40.744Z",
+      "updatedAt": "2026-12-18T17:30:46.359Z",
       "commentId": 7777973770,
       "githubAuthorId": 280397816,
       "prCreatedAt": "2026-12-15T18:46:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T17:30:46.359Z"
     },
     {
       "id": "pr-2011-9e76d7160b51-90841036c9a1",
