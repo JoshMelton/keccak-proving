@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib Keccak chi dual-output LUT3 exact frontier: two shared-input outputs cut five gates to three (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1808-c5afe70a0c87-c9499c76d6ba.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50282610448",
-      "updatedAt": "2026-12-18T12:11:08.226Z",
+      "updatedAt": "2026-12-18T12:11:16.253Z",
       "commentId": 7724544283,
       "githubAuthorId": 280343319,
       "prCreatedAt": "2026-12-15T05:20:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T12:11:16.253Z"
     },
     {
       "id": "pr-1813-dd7e03b5a56d-233363368577",
