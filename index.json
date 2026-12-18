@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact dyadic powers of the Keccak theta correction: kernel dimension 2^j, image sum-zero from 64 on (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1864-87592183f8ef-07e09b63fded.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50303624763",
-      "updatedAt": "2026-12-18T13:52:43.195Z",
+      "updatedAt": "2026-12-18T13:52:49.172Z",
       "commentId": 7725814284,
       "githubAuthorId": 354910491,
       "prCreatedAt": "2026-12-15T06:22:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T13:52:49.172Z"
     },
     {
       "id": "pr-1957-8355ae7dd409-b040f840c930",
