@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Weight-preserving binary RMFE exact width k: Hamming-weight packing forces coordinate permutations",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2107-09373cb92779-60a43ec36ea5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50330749155",
-      "updatedAt": "2026-12-18T22:12:32.612Z",
+      "updatedAt": "2026-12-18T22:12:37.561Z",
       "commentId": 7840182394,
       "githubAuthorId": 280403791,
       "prCreatedAt": "2026-12-16T02:33:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T22:12:37.561Z"
     },
     {
       "id": "pr-2106-e6151c617cd5-a7bb4af65f80",
