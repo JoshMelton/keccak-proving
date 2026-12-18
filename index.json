@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two known linear relations per Keccak chi row: exact AND cost 3, 2 or 1 frontier",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2073-ebd08c7dc408-fa4f7d24e36d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50330749155",
-      "updatedAt": "2026-12-18T20:49:34.920Z",
+      "updatedAt": "2026-12-18T20:49:47.361Z",
       "commentId": 7752219102,
       "githubAuthorId": 345997853,
       "prCreatedAt": "2026-12-15T22:38:52Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T20:49:47.361Z"
     },
     {
       "id": "pr-2074-524c173ae518-ca84822b9115",
