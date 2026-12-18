@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib Keccak lane-support inclusion has exact comparison dimension 25 against arbitrary two-sided chain encoders (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1911-5dac364baf7d-86c97251b13f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50309850840",
-      "updatedAt": "2026-12-18T14:25:42.340Z",
+      "updatedAt": "2026-12-18T14:25:47.344Z",
       "commentId": 7730098221,
       "githubAuthorId": 280398212,
       "prCreatedAt": "2026-12-15T09:14:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T14:25:47.344Z"
     },
     {
       "id": "pr-1957-8355ae7dd409-b040f840c930",
