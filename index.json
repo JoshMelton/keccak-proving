@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact state-encoding memory frontier for EthLib Keccak: injective encodings iff 1600 bits, 200 bytes, or 25 lanes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1919-5bbf30fba127-ae5f7cda3228.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50309850840",
-      "updatedAt": "2026-12-18T14:46:09.307Z",
+      "updatedAt": "2026-12-18T14:46:14.481Z",
       "commentId": 7749327193,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-15T09:24:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T14:46:14.481Z"
     },
     {
       "id": "pr-1957-8355ae7dd409-b040f840c930",
