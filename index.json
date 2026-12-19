@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Recompute a full EthLib Keccak permutation after a parity-preserving paired bit edit",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2308-5ed9d87ab0e8-b241317d7349.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:45:33.098Z",
+      "updatedAt": "2026-12-19T14:45:38.162Z",
       "commentId": 7853390551,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-18T20:42:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:45:38.162Z"
     },
     {
       "id": "pr-2307-e8253cb29756-12a266c04491",
