@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact one-way 512-bit frontier for Keccak lambda across a column partition, for arbitrary rho offsets",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2182-b547e3a8cf88-9350b272ddad.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T06:50:05.581Z",
+      "updatedAt": "2026-12-19T06:50:10.201Z",
       "commentId": 7862310887,
       "githubAuthorId": 279905927,
       "prCreatedAt": "2026-12-17T00:51:27Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T06:50:10.201Z"
     },
     {
       "id": "pr-1905-1019af2d7f30-dabc49083f66",
