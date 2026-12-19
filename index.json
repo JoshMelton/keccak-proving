@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Monomial-encoder RMFE packing is exactly AP-free against arbitrary decoders: nonlinearity buys nothing, closing #1686 limitation (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2189-fa2d0869d9d5-5834f2473834.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T05:47:39.672Z",
+      "updatedAt": "2026-12-19T05:47:44.140Z",
       "commentId": 7804223531,
       "githubAuthorId": 143047332,
       "prCreatedAt": "2026-12-17T11:18:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T05:47:44.140Z"
     },
     {
       "id": "pr-2180-7f72444a7702-c354e28a6d23",
