@@ -13,17 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact parity frontier for conflict-free diagonal bank allocation of the Keccak lane grid at pinned EthLib LANES (formal)",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2145-3fb1ae387704-7eb63c35e95a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50416286467",
-      "updatedAt": "2026-12-19T02:47:13.485Z",
+      "updatedAt": "2026-12-19T02:47:16.707Z",
       "commentId": 7838919785,
       "githubAuthorId": 280254488,
       "prCreatedAt": "2026-12-16T09:30:48Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-19T02:47:16.707Z"
     },
     {
       "id": "pr-2137-94964abf6e29-5b5407a81bf9",
