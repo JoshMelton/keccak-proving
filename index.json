@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Threshold acceptance for 24-round EthLib Keccak chi sumcheck: any slack collapses soundness to 1, all-pass error exactly min(|S|,2)/|S| (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2255-b72ed5694062-dc9f2dbfa758.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:33:18.789Z",
+      "updatedAt": "2026-12-19T09:33:23.895Z",
       "commentId": 7845440024,
       "githubAuthorId": 309176231,
       "prCreatedAt": "2026-12-18T15:45:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:33:23.895Z"
     },
     {
       "id": "pr-2246-05de4b3cf6c3-611d82d942b8",
