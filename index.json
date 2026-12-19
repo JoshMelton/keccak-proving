@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2211-76fe5574cb24-04125d846ac7",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-460-5465a80b18d7-d6c1922e04d5",
+            "points": "62",
+            "reason_excerpt": "Verified proof-body reuse supplies the established outer-stage lower bounds of 800 and 1600, alongside the exact five-stage circuit model, degree interface and transfer to EthLib rounds. The downstream proof retains these inequalities and combines them with its new middle-stage bounds to obtain 2848. Replacing this dependency would require re-establishing substantive mathematical bounds, not merely changing an import. This supports band2; it does not transfer discovery credit for the downstream degree-1024 certificate or stage-extraction argument.",
+            "reason_hash": "6796e1ea60b71baca7b68d996125a452b18ce524d07c98412d4d8df6fbb640d4"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve. The dependency contributes substantive retained mathematics beyond routine infrastructure. Its model, interfaces and inequalities are assessed together, not as separately payable fragments. The evidence supports a genuine extension rather than circular attribution or duplication, but does not demonstrate the unusually strong impact required for band3. The remaining 33 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-460-5465a80b18d7-d6c1922e04d5"
       ],
       "report": "reports/pr-2211-76fe5574cb24-04125d846ac7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T07:17:48.434Z",
+      "updatedAt": "2026-12-19T07:17:52.653Z",
       "commentId": 7823318812,
       "githubAuthorId": 114418356,
       "prCreatedAt": "2026-12-17T22:28:13Z",
