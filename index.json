@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi depth-one AND count is exactly 1600: no gate sharing, and chi^2 has no depth-one form",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2282-4fa4f21cd957-4d0bf251bbbb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T13:38:46.504Z",
+      "updatedAt": "2026-12-19T13:38:51.060Z",
       "commentId": 7860602661,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-18T18:14:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:38:51.060Z"
     },
     {
       "id": "pr-2281-353ee3da6781-1a974c419407",
