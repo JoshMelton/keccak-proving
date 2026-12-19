@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi active-AND flip exact frontier: at most two flips per row, zero iff constant, 640 cap",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2240-0c4b5e4fabcd-bbc3b815d20d.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:01:29.913Z",
+      "updatedAt": "2026-12-19T09:01:34.228Z",
       "commentId": 7843049870,
       "githubAuthorId": 283519378,
       "prCreatedAt": "2026-12-18T14:18:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:01:34.228Z"
     },
     {
       "id": "pr-2231-6a67e9751b81-1c047bf14367",
