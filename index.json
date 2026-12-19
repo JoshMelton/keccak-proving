@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib Keccak chi homogeneous trilinear gates: no nonempty chi output family computable under any tripartition",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2126-f77782137ef0-c6359e84e2ac.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50378764918",
-      "updatedAt": "2026-12-19T00:33:37.076Z",
+      "updatedAt": "2026-12-19T00:33:43.148Z",
       "commentId": 7761032904,
       "githubAuthorId": 280203164,
       "prCreatedAt": "2026-12-16T06:02:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T00:33:43.148Z"
     },
     {
       "id": "pr-2097-16490b30870a-c0355f6f0d5d",
