@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "RFC 9380 expand_message_xof exact framing frontier over pinned EthLib Keccak: injectivity and abort iff (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2319-8db8283b6b31-f193f40b7eb7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T15:01:05.091Z",
+      "updatedAt": "2026-12-19T15:01:09.754Z",
       "commentId": 7854182093,
       "githubAuthorId": 280397898,
       "prCreatedAt": "2026-12-18T21:42:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:01:09.754Z"
     },
     {
       "id": "pr-2316-ab0a51efb570-cdc37319528f",
