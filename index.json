@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2180-7f72444a7702-c354e28a6d23",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-435-a38eca07c270-78a16b4555db",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse goes beyond circuit definitions or imports: the downstream proof directly projects the earlier result's independent 1,600-gate post-first-stage bound and combines it with the new cross-row first-stage inequality to obtain 2*k >= 6400+c. Its ANF readout and normalization also support the auxiliary-block argument. These are concrete mathematical inputs, not merely routine infrastructure. The evidence supports band2, but does not demonstrate the unusually strong impact required for band3.",
+            "reason_hash": "d71e67d292fff14c6ecc6cecb86634b0d6cb85fcc35e87b68de3a1d3f2d4d594"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor, leaving the 380-point upfront payout unchanged. The earlier tail bound supplies a distinct component of the strengthened total-gate inequality rather than duplicating the new cross-row argument. No artificial splitting or circular attribution is evidenced. No recursive credit or additional award is made for imports, citations, or upstream acknowledgments."
+      },
       "dependencies": [
         "pr-435-a38eca07c270-78a16b4555db"
       ],
       "report": "reports/pr-2180-7f72444a7702-c354e28a6d23.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T05:45:58.156Z",
+      "updatedAt": "2026-12-19T05:46:02.333Z",
       "commentId": 7790304195,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-17T00:00:36Z",
