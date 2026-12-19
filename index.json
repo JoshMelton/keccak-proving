@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Five full Keccak-f[1600] rounds at depth five require 2,848 AND gates via a half-lane degree-1,024 product",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-460-5465a80b18d7-d6c1922e04d5"
+      ],
       "report": "reports/pr-2211-76fe5574cb24-04125d846ac7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T07:08:50.675Z",
+      "updatedAt": "2026-12-19T07:08:55.964Z",
       "commentId": 7823318812,
       "githubAuthorId": 114418356,
       "prCreatedAt": "2026-12-17T22:28:13Z",
