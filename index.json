@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Feynman-gate frontier of pinned EthLib Keccak chi: reachable wires iff affine, chi impossible at any gate count",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2284-66835d941df4-6e6d375e5a0b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T13:48:36.458Z",
+      "updatedAt": "2026-12-19T13:48:40.972Z",
       "commentId": 7849926645,
       "githubAuthorId": 280396744,
       "prCreatedAt": "2026-12-18T18:37:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:48:40.972Z"
     },
     {
       "id": "pr-2288-e14c28e27760-b24ee2efeaad",
