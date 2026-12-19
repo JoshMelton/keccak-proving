@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Beilinson algebra RMFE capacity is exactly EthLib Keccak L: fifteen basis paths pack k AND channels iff k<=L, L+1 impossible, 0 hypotheses (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2236-3d04e27cac97-aa42f22fd499.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T08:54:47.095Z",
+      "updatedAt": "2026-12-19T08:54:52.230Z",
       "commentId": 7842841397,
       "githubAuthorId": 280255806,
       "prCreatedAt": "2026-12-18T14:08:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:54:52.230Z"
     },
     {
       "id": "pr-2235-852115e65ccf-2b9275a4a374",
