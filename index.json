@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cross-row first-stage products raise the depth-three AND lower bound for three Keccak rounds",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-2180-7f72444a7702-c354e28a6d23.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T05:36:48.371Z",
+      "updatedAt": "2026-12-19T05:36:54.051Z",
       "commentId": 7790304195,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-17T00:00:36Z",
