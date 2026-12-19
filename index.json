@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact classification of pinned EthLib Keccak message bit encoding",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2138-d81a3072f937-06f5cb0e007b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50378764918",
-      "updatedAt": "2026-12-19T01:28:37.372Z",
+      "updatedAt": "2026-12-19T01:28:41.658Z",
       "commentId": 7763244160,
       "githubAuthorId": 282214777,
       "prCreatedAt": "2026-12-16T07:49:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T01:28:41.658Z"
     },
     {
       "id": "pr-2131-a0a46eee665c-92ea79d5ea04",
