@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Boolean-correct Keccak chi gate costs exactly two field multiplications outside characteristic two, one in characteristic two",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2175-4c6a82b01557-2cf0bc85c3b2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50418434988",
-      "updatedAt": "2026-12-19T06:32:04.866Z",
+      "updatedAt": "2026-12-19T06:32:09.237Z",
       "commentId": 7861624227,
       "githubAuthorId": 346231504,
       "prCreatedAt": "2026-12-16T20:28:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T06:32:09.237Z"
     },
     {
       "id": "pr-2039-86518dc656b4-cbff8f025d12",
