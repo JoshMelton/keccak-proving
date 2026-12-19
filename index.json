@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact TR-gate frontier of pinned EthLib Keccak chi: one gate, exactly two placements",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2337-530ae27b30cd-ac0297eac1f8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50533588206",
-      "updatedAt": "2026-12-19T21:16:47.864Z",
+      "updatedAt": "2026-12-19T21:16:52.277Z",
       "commentId": 7856476148,
       "githubAuthorId": 280396744,
       "prCreatedAt": "2026-12-18T23:35:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T21:16:52.277Z"
     },
     {
       "id": "pr-2336-90409e8abdf3-ec432adc0755",
