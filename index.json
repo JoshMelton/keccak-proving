@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact AOI21/OAI21 standard-cell frontier of Keccak chi: three gates at depth two per output bit, no two-gate formula, 15 per row and 4,800 per layer",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2249-7270f2cf6d3c-1b0b43780c02.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:29:11.588Z",
+      "updatedAt": "2026-12-19T09:29:15.839Z",
       "commentId": 7862530980,
       "githubAuthorId": 280231989,
       "prCreatedAt": "2026-12-18T15:07:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:29:15.839Z"
     },
     {
       "id": "pr-2246-05de4b3cf6c3-611d82d942b8",
