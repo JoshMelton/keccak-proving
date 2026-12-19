@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact confusion coefficient of the Keccak chi row: 2 iff single-bit key difference, 3 iff exactly one distance-two pair, else 5/2 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2265-a4365c43f028-f0ff24f91bb2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:59:35.003Z",
+      "updatedAt": "2026-12-19T09:59:39.640Z",
       "commentId": 7847469164,
       "githubAuthorId": 280394133,
       "prCreatedAt": "2026-12-18T16:33:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:59:39.640Z"
     },
     {
       "id": "pr-2262-2c4cb9634544-048c017bb7f0",
