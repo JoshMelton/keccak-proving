@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact fiber dichotomy of EthLib Keccak round constants: every iota constant has exactly one partner in the 255 period, except index 73",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2333-c0e33b642bed-f9015325e795.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50513620060",
-      "updatedAt": "2026-12-19T18:24:48.157Z",
+      "updatedAt": "2026-12-19T18:24:52.913Z",
       "commentId": 7855976735,
       "githubAuthorId": 279929159,
       "prCreatedAt": "2026-12-18T23:10:29Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T18:24:52.913Z"
     },
     {
       "id": "pr-2039-86518dc656b4-cbff8f025d12",
