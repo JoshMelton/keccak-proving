@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact three-input NAND (NAND3) frontier of EthLib Keccak chi: formula size seven, depth three (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2286-17d1723f57b4-7154832f6df7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T13:51:49.536Z",
+      "updatedAt": "2026-12-19T13:51:55.230Z",
       "commentId": 7850229664,
       "githubAuthorId": 283516480,
       "prCreatedAt": "2026-12-18T18:50:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:51:55.230Z"
     },
     {
       "id": "pr-2285-9fb6bbfb828b-8d452accdc5b",
