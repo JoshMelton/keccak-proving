@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact second-layer AND frontier of EthLib Keccak chi after bitwise majority of three states: 1600 helpers",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2261-3a32fef3d592-7a806ee4246c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:47:18.399Z",
+      "updatedAt": "2026-12-19T09:47:23.167Z",
       "commentId": 7846335155,
       "githubAuthorId": 280344643,
       "prCreatedAt": "2026-12-18T16:18:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:47:23.167Z"
     },
     {
       "id": "pr-2227-b73e92334eea-50da620882bc",
