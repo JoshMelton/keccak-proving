@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Miller-gate frontier of pinned EthLib Keccak chi: one gate, exactly two placements",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2287-21876c5786b0-94dc50884625.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:01:42.454Z",
+      "updatedAt": "2026-12-19T14:01:51.418Z",
       "commentId": 7850306725,
       "githubAuthorId": 280396744,
       "prCreatedAt": "2026-12-18T18:51:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:01:51.418Z"
     },
     {
       "id": "pr-2295-347d16b010c6-6652dee5539e",
