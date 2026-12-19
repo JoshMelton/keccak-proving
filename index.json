@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Single-overwrite-robust monotone AND packing needs exactly 3k points: private-triple frontier",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2280-4b5ca1f1ac14-0c44fc77d952.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T13:35:37.839Z",
+      "updatedAt": "2026-12-19T13:35:42.303Z",
       "commentId": 7849033773,
       "githubAuthorId": 280337100,
       "prCreatedAt": "2026-12-18T18:01:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:35:42.303Z"
     },
     {
       "id": "pr-2282-4fa4f21cd957-4d0bf251bbbb",
