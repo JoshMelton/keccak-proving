@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Pauli spectrum of the Keccak chi row: sums 0/+-2/+-4, census 828/176/20, 196 nonzero terms (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2300-ef6497bac123-7168fbde6741.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:18:14.961Z",
+      "updatedAt": "2026-12-19T14:18:19.675Z",
       "commentId": 7851548091,
       "githubAuthorId": 103346279,
       "prCreatedAt": "2026-12-18T19:45:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:18:19.675Z"
     },
     {
       "id": "pr-2296-ca38e3daf207-3ca31e5b22ce",
