@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi AND-gate fault-injectivity dichotomy: arbitrary output stuck-at faults stay bijective, one input stuck-at-1 collapses fibres to at most two",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2270-fe679bcbb562-3d895164a497.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T10:02:22.932Z",
+      "updatedAt": "2026-12-19T10:02:27.851Z",
       "commentId": 7847507023,
       "githubAuthorId": 280239093,
       "prCreatedAt": "2026-12-18T17:00:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T10:02:27.851Z"
     },
     {
       "id": "pr-2266-858db2e15012-82e06ab3c013",
