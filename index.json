@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "EthLib KeccakBits pad10*1 exact frontier: injective byte-bit codec, shortest padding with true bits exactly at both ends, absorb leaves capacity unchanged",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2276-def9c61252e9-d1f9064015b5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T13:31:27.362Z",
+      "updatedAt": "2026-12-19T13:31:33.318Z",
       "commentId": 7848820699,
       "githubAuthorId": 182282037,
       "prCreatedAt": "2026-12-18T17:51:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:31:33.318Z"
     },
     {
       "id": "pr-2282-4fa4f21cd957-4d0bf251bbbb",
