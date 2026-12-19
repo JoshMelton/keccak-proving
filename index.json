@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact submodular-QUBO frontier of EthLib Keccak chi row: ferromagnetic energy cannot encode chi at any auxiliary width, unrestricted QUBO can (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2245-1f3839fc9713-7d21a3c3e331.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:26:23.861Z",
+      "updatedAt": "2026-12-19T09:26:28.485Z",
       "commentId": 7843546825,
       "githubAuthorId": 322332735,
       "prCreatedAt": "2026-12-18T14:34:13Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:26:28.485Z"
     },
     {
       "id": "pr-2258-255a1d41accd-dda6fa5256c3",
