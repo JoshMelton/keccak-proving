@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Universal-field Relaxed-R1CS/CCS/ProtoStar IVC folding frontier, unconditional degree-4 two-round Keccak, and end-to-end EthLib keccak256 R1CS soundness",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2341-79a9f3f8c1a4-8a34f5c85417.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50533588206",
-      "updatedAt": "2026-12-19T21:18:26.679Z",
+      "updatedAt": "2026-12-19T21:18:31.381Z",
       "commentId": 7856973229,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-19T00:06:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T21:18:31.381Z"
     },
     {
       "id": "pr-2337-530ae27b30cd-ac0297eac1f8",
