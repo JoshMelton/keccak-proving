@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Lane-matrix action bilinear rank frontier: arbitrary binary 25-lane mixing matrix on a lane slice costs exactly 625 AND products",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2237-9a8866ff2b67-ac61021fdc7c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T08:56:26.052Z",
+      "updatedAt": "2026-12-19T08:56:30.842Z",
       "commentId": 7842899521,
       "githubAuthorId": 279907293,
       "prCreatedAt": "2026-12-18T14:09:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:56:30.842Z"
     },
     {
       "id": "pr-2236-3d04e27cac97-aa42f22fd499",
