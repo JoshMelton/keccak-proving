@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Balanced approximate Keccak chi frontier bridged to EthLib chi: worst-row error exactly (5-floor(g/R)) quarters, total sharp simultaneously",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2226-3f6a574b81e7-3b090cd463ba.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T08:45:23.094Z",
+      "updatedAt": "2026-12-19T08:45:27.565Z",
       "commentId": 7840603876,
       "githubAuthorId": 280397649,
       "prCreatedAt": "2026-12-18T12:35:41Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:45:27.565Z"
     },
     {
       "id": "pr-2237-9a8866ff2b67-ac61021fdc7c",
