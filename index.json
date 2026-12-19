@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact permutation reuse and live cache size for native Keccak-256 batch replay",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2304-4c1e80807b32-deda8794aaf0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:29:25.514Z",
+      "updatedAt": "2026-12-19T14:29:29.809Z",
       "commentId": 7852324888,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-18T20:18:08Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:29:29.809Z"
     },
     {
       "id": "pr-2310-968cbf278860-be7a8283df81",
