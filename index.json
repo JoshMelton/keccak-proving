@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact image of second-iterate Keccak chi displacement: pairwise disjoint lanes, closed form a4 & ~a1 & ~a3",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2235-852115e65ccf-2b9275a4a374.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T08:53:08.885Z",
+      "updatedAt": "2026-12-19T08:53:13.889Z",
       "commentId": 7842867383,
       "githubAuthorId": 280344240,
       "prCreatedAt": "2026-12-18T14:03:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:53:13.889Z"
     },
     {
       "id": "pr-2240-0c4b5e4fabcd-bbc3b815d20d",
