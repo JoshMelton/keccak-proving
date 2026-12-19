@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact byte-serial absorb decomposition for EthLib Keccak: absorbBlock is the fold of xorBlockByte at every rate, with byte merge and commutation",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2336-90409e8abdf3-ec432adc0755.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50533588206",
-      "updatedAt": "2026-12-19T21:15:11.548Z",
+      "updatedAt": "2026-12-19T21:15:16.270Z",
       "commentId": 7856224901,
       "githubAuthorId": 280340452,
       "prCreatedAt": "2026-12-18T23:24:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T21:15:16.270Z"
     },
     {
       "id": "pr-2335-08eb0de10acb-3266908c4e7e",
