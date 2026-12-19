@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact folding-line bad-challenge frontier for multilinear Keccak GKR residuals in characteristic two, anchored on the pinned chi multilinear extension",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2321-e0e724a516c9-427201bf5ada.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50503865735",
-      "updatedAt": "2026-12-19T16:30:56.382Z",
+      "updatedAt": "2026-12-19T16:31:01.051Z",
       "commentId": 7854672297,
       "githubAuthorId": 282216003,
       "prCreatedAt": "2026-12-18T22:05:57Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T16:31:01.051Z"
     },
     {
       "id": "pr-2318-4cc56624df7f-7862bf82e29b",
