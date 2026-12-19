@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak chi multilinear extension contracts to the centre at exact rate 1-(1-M)^2/2, sharp for every M",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2291-af877ccfe9e3-ae9b0e060d6a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:05:15.209Z",
+      "updatedAt": "2026-12-19T14:05:19.612Z",
       "commentId": 7850572873,
       "githubAuthorId": 280414461,
       "prCreatedAt": "2026-12-18T19:03:54Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:05:19.612Z"
     },
     {
       "id": "pr-2290-65962261a0a8-4098bf3d4cdd",
