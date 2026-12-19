@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "PlonK running-accumulator dichotomy, two-challenge permutation soundness, EthLib pi-rho wiring census, and keccak256 trace soundness",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2310-968cbf278860-be7a8283df81.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:35:56.359Z",
+      "updatedAt": "2026-12-19T14:36:00.683Z",
       "commentId": 7853057758,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-18T20:53:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:36:00.683Z"
     },
     {
       "id": "pr-2309-9e2a11422f83-6b35d4a7c699",
