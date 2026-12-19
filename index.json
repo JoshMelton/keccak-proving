@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Biased-input approximate Keccak chi frontier bridged to EthLib chi: total weighted error exactly (5R-min(g,b))_+ min(p,q)^2 (p+q)^(5R-2)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2231-6a67e9751b81-1c047bf14367.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T08:59:45.129Z",
+      "updatedAt": "2026-12-19T08:59:49.974Z",
       "commentId": 7841763772,
       "githubAuthorId": 280397649,
       "prCreatedAt": "2026-12-18T13:25:41Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T08:59:49.974Z"
     },
     {
       "id": "pr-2238-2e1bf213e7cd-47fab7a4f187",
