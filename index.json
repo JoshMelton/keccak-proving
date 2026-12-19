@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact AND frontier for the Keccak chi-triple alternation layer: n gates for n triples at arbitrary depth and sharing (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2320-dfdfb15752fa-39a2aaaf64dd.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T15:02:47.989Z",
+      "updatedAt": "2026-12-19T15:02:53.711Z",
       "commentId": 7854428558,
       "githubAuthorId": 280393744,
       "prCreatedAt": "2026-12-18T21:54:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:02:53.711Z"
     },
     {
       "id": "pr-2319-8db8283b6b31-f193f40b7eb7",
