@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact local-tester soundness frontier for Keccak chi graph code: violated checks between dist and 3 dist, both sharp",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2292-9630a9c2dbc4-c1ea3c0dd44f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50487537788",
-      "updatedAt": "2026-12-19T14:06:59.988Z",
+      "updatedAt": "2026-12-19T14:07:04.160Z",
       "commentId": 7850751827,
       "githubAuthorId": 280396766,
       "prCreatedAt": "2026-12-18T19:07:06Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:07:04.160Z"
     },
     {
       "id": "pr-2291-af877ccfe9e3-ae9b0e060d6a",
