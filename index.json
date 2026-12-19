@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Data-dependent rotation channel RMFE exact classification: width 1 at k=1, width 2 at k=2, impossible at every width for k>=3",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1814-acb8ba91f7ee-8e7fb1333144.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50378764918",
-      "updatedAt": "2026-12-19T00:22:31.629Z",
+      "updatedAt": "2026-12-19T00:22:36.475Z",
       "commentId": 7856427191,
       "githubAuthorId": 322333115,
       "prCreatedAt": "2026-12-15T05:26:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T00:22:36.475Z"
     },
     {
       "id": "pr-2124-eee0bdc25bc6-64d9051508ba",
