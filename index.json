@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact zero-error broadcast frontier for pinned EthLib Keccak chi: 11 symbols with own-bit side information, 16 with next-bit, 32 with none",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2242-31951a946a9a-3e6eb4afcf51.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:11:44.986Z",
+      "updatedAt": "2026-12-19T09:11:49.134Z",
       "commentId": 7843138307,
       "githubAuthorId": 211718400,
       "prCreatedAt": "2026-12-18T14:21:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:11:49.134Z"
     },
     {
       "id": "pr-2241-f3df6b1959a7-e49c058de073",
