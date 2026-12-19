@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Keccak one-round division-property exact frontier over pinned EthLib: 320-row factorization, 543^320 allowed pairs, zero dichotomies (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2258-255a1d41accd-dda6fa5256c3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/50444226479",
-      "updatedAt": "2026-12-19T09:35:01.026Z",
+      "updatedAt": "2026-12-19T09:35:05.363Z",
       "commentId": 7845833761,
       "githubAuthorId": 283517659,
       "prCreatedAt": "2026-12-18T15:57:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:35:05.363Z"
     },
     {
       "id": "pr-2255-b72ed5694062-dc9f2dbfa758",
