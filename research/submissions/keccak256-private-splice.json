@@ -1,0 +1,107 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "construction",
+  "title": "Keccak-256 of privately clipped block fragments with one state carried across every cut",
+  "claim": "Given any q ordered buffers X_i of 136 B_i bytes and binary controls c_i of width d_i, take the first min(c_i,B_i) full blocks from each buffer, concatenate them in order and append a T-byte trailer Y. Data and control bits are affine functions of one fixed n-byte input register. The register may encode correlations. I construct a chronological XOR/AND circuit for the exact EthLib Keccak-256 digest with a budget of Σ_i (40000 B_i + B_i + d_i) + 38400 floor(T/136) + 36992 AND gates. When each clipped count is constant as a function of the register, the stronger bound is 38400 floor(M/136) + 36992 for the actual assembled byte size M. The raw codes may still vary within the saturated range. The buffer capacities, control widths and trailer length are public. Zero buffers, empty fragments, a zero-length trailer and saturated codes are covered. All permutations run 24 rounds.",
+  "novelty": "An interior private cut changes where every later byte occurs. After each physical slot I prove that the 1600-bit state equals canonical absorption at the private count of blocks actually included. A threshold selects either the state obtained by absorbing this slot or its predecessor. A proof about padding after aligned concatenation then lets the next fragment resume at this private depth without shifting its bytes or inserting padding at the cut. The final state feeds a fixed-size trailer, padded once. For B=(5,9), d=(3,4), T=135 the theorem gives 597,013 AND gates over 15 calls. A separate implementation of a binary shifter over the input costs 646,790 for this shape. Both costs include selection and the full 32-byte digest.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/3673",
+      "relationship": "This closed proposal describes the aligned boundary for resuming absorption. The new construction compiles private lengths and a changing cursor into one chronological circuit, with a proof for all 32 output bytes."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/3284",
+      "relationship": "Supplies the binary threshold decoder and the correspondence to the EthLib digest. A single clipped prefix cannot in general express a second buffer that moves with the length of the first."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4235",
+      "relationship": "Supplies the bank composition and wire preservation proofs that let us add decoders as the stream advances. Apply its main theorem to the affine assembled input when every clipped count is fixed. The other branch permits interior private cuts."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/2571",
+      "relationship": "Supplies the wire-preserving round construction used to continue after a private cut."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/784",
+      "relationship": "Supplies the chronological AND circuit model and 24-round Keccak compilation with a final four-lane readout."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4185",
+      "relationship": "Related closed proposal about segmentation of message bits and block absorption. Here the positions of the segments in the assembled byte string are private and selector costs are included."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4260",
+      "relationship": "Selects after computing a list of digests. Here a selected chaining state becomes the input to later fragments of the same digest."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4355",
+      "relationship": "Our separate private-checkpoint construction shares unmasked prefixes across a batch and selects the input to each final permutation. This proof maintains a single state through repeated interior cuts and resumes absorption without padding those cuts."
+    }
+  ],
+  "research_direction": "AND gate bounds for complete Ethereum Keccak-256 on streams with private interior boundaries.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/3673",
+        "title": "Exact checkpoint-resume boundary for EthLib Keccak-256 absorption: whole rate blocks iff (formal)",
+        "authors": [
+          "zhaoyun114"
+        ],
+        "priority_evidence": "Public PR #3673 opened on 2026-12-23.",
+        "relationship": "This closed proposal describes the aligned boundary for resuming absorption. The new construction compiles private lengths and a changing cursor into one chronological circuit, with a proof for all 32 output bytes."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/3284",
+        "title": "One EthLib Keccak-256 circuit for a private binary byte length across any number of rate blocks",
+        "authors": [
+          "JoshMelton"
+        ],
+        "priority_evidence": "Public PR #3284 opened on 2026-12-21.",
+        "relationship": "Supplies the binary threshold decoder and the correspondence to the EthLib digest. A single clipped prefix cannot in general express a second buffer that moves with the length of the first."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4235",
+        "title": "Keccak-256 batches with shared sponge states and private endpoint selection",
+        "authors": [
+          "JoshMelton"
+        ],
+        "priority_evidence": "Public PR #4235 opened on 2026-12-25.",
+        "relationship": "Supplies the bank composition and wire preservation proofs that let us add decoders as the stream advances. Apply its main theorem to the affine assembled input when every clipped count is fixed. The other branch permits interior private cuts."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/2571",
+        "title": "One EthLib Keccak-256 circuit for variable-length batches with shared prefixes and masked sibling blocks",
+        "authors": [
+          "JoshMelton"
+        ],
+        "relationship": "Supplies the wire-preserving round construction used to continue after a private cut.",
+        "priority_evidence": "Public PR #2571 opened on 2026-12-19."
+      }
+    ],
+    "discovery_basis": "Compared the public proof index and GitHub work on checkpoint resumption, private lengths, padded block partitions, composition and digest routing. Conditional updates and block-aligned resumption are established techniques. The contribution is their chronological circuit proof for independently clipped fragments with one final EthLib digest."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak256-private-splice.json",
+    "reproduce": "Run pnp check research/submissions/keccak256-private-splice.json --lean in the pinned Keccak Proving v7 environment. The theorem is Splice.result."
+  },
+  "dependencies": [
+    {
+      "id": "pr-4235-a489e693c30d-47656d2f4004",
+      "use": "Use PrivatePrefixes.result on the assembled message when clipped lengths are constant. In the variable case use combine to append the decoder to the existing bank and carry and compose to preserve the live sponge wires across each update.",
+      "importance": "The decoder must coexist with a state that already depends on earlier private choices. The extension lemmas make the gate count additive. Its result also removes decoder, state selection and skipped blocks from the fixed case."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    "contributions": "Codex developed the private cursor invariant, the Lean proof and the independent replay against PyCryptodome, and compared alternative schedules."
+  },
+  "limitations": "Only whole 136-byte blocks can be dropped at interior cuts. The trailer can have any public size and affine contents. XOR, constants and fanout are free. This is a sufficient circuit bound. The numerical comparisons are separate examples and do not establish optimality. A simple tree using raw length bits saves 10 gates on one seven-block example. Improved decoders and mixed schedules could do better. No timing, EVM gas or side-channel guarantee follows."
+}
