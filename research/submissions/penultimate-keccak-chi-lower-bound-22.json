@@ -1,0 +1,102 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Unconditional 22-product lower bound for penultimate Keccak chi slice outputs, full-state EthLib chi anchor, and 17-product punctured parity floor",
+  "claim": "Contribution.penultimate_keccak_chi_lower_bound_22 proves unconditionally over ZMod 2 that every depth-one affine-product circuit computing the ten penultimate Keccak chi slice outputs (all five column parities and all five diagonal bits) requires at least 22 bilinear products (sharpening the open [21, 24] interval of PR #284 and PR #403 to [22, 24] and closing all 30 aggregate slack profiles studied in PR #414 and PR #4045), anchors this 22-product lower bound directly to full-state executable EthLib.Cryptography.Hash.Keccak.chi at every slice z0 : Fin 64, and proves the companion 17-product lower bound for the five punctured off-diagonal four-row column parities sum_{y != e} chiCell b e y (sharpening [16, 19] to [17, 19]). Specifically: (1) Slice lower bound (22 <= g): any depth-one affine-product circuit over Fin 5 x Fin 5 -> ZMod 2 computing all five column parities sum_{y : Fin 5} (b (e, y) + (1 + b (e+1, y)) * b (e+2, y)) and all five diagonal bits b (e, e) + (1 + b (e+1, e)) * b (e+2, e) satisfies 22 <= g. (2) Full-state EthLib chi anchor (22 <= g): for every z0 : Fin 64, any depth-one affine-product circuit over all 1,600 state bits of EthLib.Cryptography.Hash.Keccak.State (via EthLib.Cryptography.Models.KeccakBits.ofLanes) computing all five post-chi column parities KeccakBits.column (ofLanes (Keccak.chi A)) e z0 and all five diagonal bits ofLanes (Keccak.chi A) e e z0 satisfies 22 <= g. (3) Punctured four-row column-parity floor (17 <= g): any depth-one affine-product circuit computing the five punctured parities sum_{y in Finset.univ.erase e} (b (e, y) + (1 + b (e+1, y)) * b (e+2, y)) (the five-output residual after the five diagonals in PR #284) satisfies 17 <= g. Proof architecture: exact polarization and 5-pivot diagonal-basis reduction over ZMod 2 with zero external relaxation assumptions, followed by a kernel-checked refutation of g - 5 <= 16 across all 32^5 alteration tuples d : Fin 5 -> Fin 32 via (a) a universal t = 3 Koszul flattening engine across all 155 three-dimensional subspaces (31 C_5-orbits) and 50 canonical D_5-orbits using the GL_3(F_2) exterior-square cofactor identity, exact r x r inverses, and 1,240 witnesses; (b) complete elimination of all p2 <= 2 tuples (25 rank-12/14 + 5 killing subspaces) and all 979 LP-infeasible p2 >= 3 D_5-orbits (35 sparse integer Farkas certificates); and (c) exact refutation of all 35 LP-feasible D_5-orbits (34 non-pure orbits via tight/slack branching with zero-slack kernel-orthogonality rowAvail rank floors, and the pure orbit d = (1, 2, 4, 8, 16) via 10-query tightness, 45 Koszul rank-15 pair exclusions, and D_5-reduced branching on the remaining 10-mask support).",
+  "novelty": "PR #284 gave a 24-product per-slice circuit for the ten penultimate Keccak chi outputs (5 diagonals + 19 residual products for the 5 punctured off-diagonal parities); PR #302 proved a 20-product column-parity lower bound; PR #403 proved the 21-product penultimate-slice lower bound (leaving [21, 24] open); and subsequent partial-exclusion results PR #414 (3 zero-slack profiles by query parity) and PR #4045 (12 profiles with n18 <= 2 by a universal Koszul Farkas certificate assuming RelaxNat hypotheses) explicitly left the remaining 15+ profiles — including all 10 exact-relaxation-feasible profiles — unresolved. Here we prove the first unconditional 22-product lower bound directly from arbitrary depth-one affine-product circuits (zero assumed relaxation axioms, closing all 30 aggregate slack profiles and all 32^5 alteration tuples, including every relaxation-feasible orbit), bind it directly to executable EthLib.Cryptography.Hash.Keccak.chi at every slice z0 : Fin 64, and simultaneously establish the first 17-product lower bound for the five punctured four-row column parities ([16, 19] -> [17, 19]), with zero self-definitions in the theorem statement, zero decide +kernel, and default Lean 4.36.0 heartbeats.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/403",
+      "relationship": "Prior 21-product lower bound for the ten penultimate Keccak chi slice outputs (research/submissions/penultimate-chi-lower-bound-21.json, leaving [21, 24] open). We sharpen this lower bound unconditionally from 21 to 22 (tightening [21, 24] to [22, 24]), extend it to full-state EthLib.Cryptography.Hash.Keccak.chi, and add the 17-product punctured column-parity lower bound."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/284",
+      "relationship": "Defines the ten penultimate slice outputs and proves the 24-product upper bound (5 diagonal products + 19 residual products for the 5 punctured off-diagonal column parities). Our theorem tightens the 10-output interval from [21, 24] to [22, 24] and the 5-punctured-parity interval from [16, 19] to [17, 19]."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4045",
+      "relationship": "Excluded 12 of the 30 aggregate slack profiles (n18 <= 2) under assumed RelaxNat hypotheses via a universal Koszul Farkas certificate, leaving 18 profiles (including all 10 LP/MILP-feasible profiles) and the 22-product lower bound open. Our proof eliminates all relaxation assumptions and closes all 30 profiles (all 32^5 alteration tuples) unconditionally."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/414",
+      "relationship": "Excluded three zero-slack 21-product capacity profiles by query-parity syndromes (research/submissions/penultimate-chi-slack-parity.json). Superseded by our unconditional 22-product circuit lower bound."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/302",
+      "relationship": "Prior 20-product lower bound for the five chi column parities alone (research/submissions/chi-column-parities-lower-bound-20.json); established the polar-matrix and t = 3 Koszul framework generalized here across all 155 three-dimensional subspaces and 50 canonical altered D_5-orbits."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4625",
+      "relationship": "Companion column-parity frontier result by the same author (exact two-row optimum 9, beyond-Koszul lower bounds 13 and 16 for r = 3, 4, and 23-product slice / 1,472 full-state EthLib column-parity upper bound). The present theorem resolves the distinct 10-output penultimate-slice problem (22 <= g) and the 5-punctured-parity residual problem (17 <= g)."
+    },
+    {
+      "reference": "https://arxiv.org/abs/1112.6007",
+      "relationship": "Landsberg and Ottaviani, New lower bounds for the border rank of matrix multiplication. Source of the Koszul flattening method extended here via the GL_3(F_2) cofactor identity across all 50 canonical altered D_5-orbits."
+    },
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Proofs/Models/KeccakBits.lean",
+      "relationship": "Pinned EthLib bit-level KeccakBits.ofLanes, KeccakBits.column, ofLanes_ofLanes, and chi_ofLanes bridge used to anchor the 22-product slice lower bound directly to executable EthLib.Cryptography.Hash.Keccak.chi."
+    }
+  ],
+  "research_direction": "Exact multiplicative complexity of penultimate Keccak chi slice outputs: tightening [21, 24] to [22, 24] and punctured parities [16, 19] to [17, 19].",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/403",
+        "title": "At least 21 products for the ten penultimate Keccak chi slice outputs",
+        "authors": [
+          "pixelcircuits"
+        ],
+        "relationship": "Previous 21-product lower bound on the ten penultimate slice outputs; our theorem improves 21 to 22 unconditionally and adds full-state EthLib chi binding plus the 17-product punctured column-parity floor.",
+        "priority_evidence": "Merged PR #403 on MuncleUscles/keccak-proving:research (research/submissions/penultimate-chi-lower-bound-21.json)."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/284",
+        "title": "The round before the last needs 24 AND gates per slice, not 25: the last two rounds read through 256 bits cost 1,792 gates, 64 fewer",
+        "authors": [
+          "instasamer"
+        ],
+        "relationship": "Published 24-product per-slice upper bound (5 diagonal + 19 residual products) setting the upper endpoint of [22, 24] and [17, 19].",
+        "priority_evidence": "Merged PR #284 on MuncleUscles/keccak-proving:research (research/submissions/penultimate-round-slice-24.json)."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4045",
+        "title": "Penultimate Keccak chi slice needs at least three cost-18 rows: universal Koszul Farkas certificate excludes all 12 slack profiles with n18 <= 2",
+        "authors": [
+          "dhozil"
+        ],
+        "relationship": "Prior partial slack-profile exclusion (12 of 30 profiles under assumed RelaxNat hypotheses); our proof removes all relaxation assumptions and closes all 30 profiles unconditionally.",
+        "priority_evidence": "Merged PR #4045 on MuncleUscles/keccak-proving:research (research/submissions/penultimate-chi-n18-at-least-three-fixed.json)."
+      },
+      {
+        "reference": "https://arxiv.org/abs/1112.6007",
+        "title": "New lower bounds for the border rank of matrix multiplication",
+        "authors": [
+          "J. M. Landsberg",
+          "Giorgio Ottaviani"
+        ],
+        "relationship": "Koszul flattening technique generalized across all 155 three-dimensional subspaces and 50 canonical altered D_5-orbits.",
+        "priority_evidence": "arXiv preprint posted December 2011."
+      }
+    ],
+    "discovery_basis": "Inspected all merged and open keccak-proving submissions on penultimate chi (#284, #302, #403, #414, #4045, #4625). Classified all 32^5 altered-row tuples d : Fin 5 -> Fin 32 under D_5 symmetry after exact 5-pivot diagonal-basis reduction. Computed exact Koszul flattening ranks across all 155 three-dimensional subspaces (31 C_5-orbits) and all 50 canonical D_5-orbits of altered row triples with explicit r x r GF(2) inverses and GL_3(F_2) witnesses; solved the complete LP/duality classification via exact integer Farkas certificates (eliminating all p2 <= 2 tuples via 25 + 5 subspaces and all 979 LP-infeasible p2 >= 3 orbits via 35 sparse Farkas certificates); and refuted all 35 LP-feasible orbits (34 non-pure orbits via tight/slack branching with zero-slack kernel orthogonality rowAvail bounds, and the pure orbit d = (1, 2, 4, 8, 16) via 10-query tightness, 45 Koszul rank-15 pair exclusions, and D_5-reduced tight/slack + mask-multiplicity trees), then independently verified every certificate in pure integer arithmetic and formalized the complete end-to-end proof in Lean 4.36.0."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/penultimate-keccak-chi-lower-bound-22.json",
+    "reproduce": "Run `pnp check research/submissions/penultimate-keccak-chi-lower-bound-22.json --lean` (Policy v7 Lean 4.36.0 against pinned EthLib@212d502f). Local verification with `lake env lean --trust=0 -DwarningAsError=true` (default maxHeartbeats/maxRecDepth) passed in 141.15s (wrapped in isolated namespace: 144.54s; `lake env leanchecker`: 106.40s; axioms: [propext, Classical.choice, Quot.sound]; self_defs: 0; outside-namespace leaks: 0; canonical formal_statement: 19,126 B)."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "gemini-antigravity",
+      "harness": "antigravity"
+    },
+    "contributions": "Discovered the complete unconditional 22-product penultimate Keccak chi slice lower bound (and 17-product punctured off-diagonal column-parity lower bound) combining the 50-orbit GL_3(F_2)-cofactor universal Koszul flattening engine, 25+5 p2 <= 2 elimination, 35-certificate Piece-2 Farkas cover, zero-slack kernel-orthogonality decision trees for all 34 non-pure LP-feasible orbits, and Koszul-15 pair-exclusion + D_5 refutation of the pure orbit; formalized, verified, and packaged the complete Lean 4.36.0 proof with direct EthLib.Cryptography.Hash.Keccak.chi anchoring."
+  },
+  "limitations": "The lower bounds 22 <= g (ten penultimate slice outputs) and 17 <= g (five punctured off-diagonal column parities) hold in the depth-one affine-product model on a single 25-bit slice (matching PR #284, PR #302, and PR #403), including circuits that read all 1,600 input bits of EthLib.Cryptography.Hash.Keccak.State to compute a single slice z0. Exact multiplicative complexity remains open in [22, 24] for the ten penultimate outputs and [17, 19] for the five punctured off-diagonal parities, and no lower bound is claimed for deeper (>= 2 multiplicative layers) unrestricted XOR-AND circuits or multi-slice gate sharing across all 64 slices."
+}
