@@ -1,0 +1,82 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Compute the full Ethereum logs Bloom in one Keccak circuit with duplicate suppression before decoding",
+  "claim": "Fix the topic count of each of L logs, with T topics in total. Partition the 3(L+T) Keccak indices into G public groups of sizes c. There is a chronological XOR/AND circuit that computes all 2,048 bits of EthLib Bloom.ofLogs for every list of logs of that shape. Its binary AND budget is 35,872 L + 36,192 T + sum over groups of [2,047 c + 11 c(c−1)/2] + 2,048 max(0,G−1). The inputs are the actual address and topic bits. Padding, all 24 rounds of each Keccak-256 hash, index extraction and set union are included. With one address and four topics a single group gives 212,500 ANDs. Computing the same projections, separately decoding the fifteen indices at 2,036 ANDs each and combining fifteen vectors by fourteen full-width ORs gives a constructed budget of 239,852.",
+  "novelty": "In a group, an index is enabled only if its value does not occur later. Charge ten ANDs for each equality of 11-bit words and one AND into the enable. Start each binary decoder at its enable, paying one product per parent for both children. Exactly one copy of each distinct index contributes a one-hot vector, so XOR suffices inside each group. This handles both repeated log entries and coincident indices from different hashes. Between groups, pay a full 2,048-bit OR. Public grouping limits the number of pair comparisons. The proof transports PR #548's chronological projection circuits into an extensible bank, proves the big-endian bit bridge, and identifies the final bits directly with native Bloom.ofLogs.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/548",
+      "relationship": "Computes three 11-bit indices per entry. Its limitations explicitly exclude the full filter. This proof applies its theorem directly and supplies the complete accumulator."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4247",
+      "relationship": "Closed proposal for joint decoding into three separate one-hot vectors. Its familiar 2,036-gate single-index construction supplies a comparison cost. Here the requested outputs are the union after real hashes."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4482",
+      "relationship": "One-hot routing for batched private reads before hashing. Here the selector values come from the hashes, and duplicate suppression lets XOR implement a group union."
+    },
+    {
+      "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Execution/Proofs/Blocks/Bloom.lean#L81-L91",
+      "relationship": "Native theorem characterizing the set bits of a logs Bloom. The final equality uses this equivalence."
+    }
+  ],
+  "research_direction": "Multiplicative complexity of full 24-round Keccak-256 computations required for Ethereum receipt and block log filters.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/548",
+        "title": "Prove one-block Ethereum Keccak circuit bounds for selectors and log-bloom indices",
+        "authors": [
+          "sofakingdom82"
+        ],
+        "relationship": "Directly applies TagBatch.OutputCone.ethereum_projections at choice 3 for the chronological Keccak circuits and readout bounds.",
+        "priority_evidence": "Credited pr-548-5fb06302a9f1-0f95979f8b16."
+      },
+      {
+        "reference": "https://github.com/MuncleUscles/keccak-proving/pull/4247",
+        "title": "Joint one-hot decoding of three EthLib Bloom indices costs exactly 6,108 AND gates (formal)",
+        "authors": [
+          "gqzy1"
+        ],
+        "relationship": "Constructed comparison using the separate-output subset-monomial decoder. The lower-bound claim is not used.",
+        "priority_evidence": "Public PR #4247, closed."
+      },
+      {
+        "reference": "https://github.com/ethereum/EthLib/blob/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Execution/Blocks/Bloom.lean",
+        "title": "Ethereum logs Bloom specification",
+        "authors": [
+          "EthLib contributors"
+        ],
+        "relationship": "Uses the concrete Bloom.bits and Bloom.ofLogs with the native Keccak-256 hash, byte ordering and address/topic list.",
+        "priority_evidence": "Pinned EthLib 212d502f4cdecf59985e427a7c31e5a623be5416."
+      }
+    ],
+    "discovery_basis": "Compared merged records, current open PRs, credited bricks and public PR descriptions for Bloom, one-hot, accumulator, bitset, log-bloom and event logs. The closest are #548 and #4247. No equivalent end-to-end grouped union found in this screen. No global priority claim."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-logs-bloom-groups.json",
+    "reproduce": "Run pnp check research/submissions/keccak-logs-bloom-groups.json --lean with the pinned keccak-proving Policy v7 environment on Lean 4.36.0. Check ReceiptCircuit.result."
+  },
+  "dependencies": [
+    {
+      "id": "pr-548-5fb06302a9f1-0f95979f8b16",
+      "use": "Use TagBatch.OutputCone.ethereum_projections to instantiate the three native Keccak index words for every address and topic. Lift the chronological bit circuit onto actual log input bits.",
+      "importance": "Supplies the charged full Ethereum Keccak-256 projection and all 33 index bits for every 20-byte address and 32-byte topic."
+    }
+  ],
+  "attribution": {
+    "wallet": "0x64Fd8122a56C09a6219C515d9261817D31E97Dd6",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "GPT-6",
+      "harness": "Codex"
+    },
+    "contributions": "Used Codex to develop and check the bank embedding, native index bridge, grouped union, exact cost accounting and independent simulation. Reuses the 24-round hash projections from credited #548."
+  },
+  "limitations": "Shape and group sizes are public. Address and topic bytes are unrestricted. The outputs are the 2,048 filter bits, and individual digests are not required. The budget counts binary ANDs with free affine wiring. The comparison is a constructed schedule. Neither optimality nor a measured prover speedup is claimed."
+}
